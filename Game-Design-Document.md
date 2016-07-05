@@ -20,13 +20,13 @@
 ### Game Design
 
 #### Objective
-[explain the goal of the game]
+The goal of the game is to hit any of the 3 rocks 4 times before your opponent to drop the rock on your opponent.
 
 #### Gameplay Mechanics
-[detail the game mechanics, do not include anything about theme/artwork]
+This is a multiplayer game played together on the same device. You must time your taps which move an object inward to contact another object.
 
 #### Level Design
-[describe what a typical level or puzzle would look like]
+The level is 
 
 [Back to top ^](#)
 
@@ -35,11 +35,10 @@
 ### Technical
 
 #### Scenes
-* [list the different scenes/screens used in the game]
+* Start screen, playing screen, and restart screen
 
 #### Controls/Input
-[describe the control scheme used in the game]
-
+The game is based on timing your taps at the right time
 #### Classes/SKS
 * Classes
   * [list classes needed and some basic information about required implementation]
